@@ -1,7 +1,7 @@
 # msCalculEurika : Architecture microservices et déploiement Docker
 
-Projet de base fourni par l'enseignante dans le cadre du cours DevOps.
-Déploiement, tests et documentation réalisés par [Ton nom].
+
+Déploiement, tests et documentation réalisés par chaima bahloul.
 
 ## Architecture
 
